@@ -6,7 +6,7 @@
 
   <br/>
 
-  I build tools that make computers more useful — from keyboard-driven interfaces to embedded firmware and AI-powered automation.
+  I build tools that make computers more useful - from keyboard-driven interfaces to embedded firmware and AI-powered automation.
 </div>
 
 ## 🛠️ Technologies
