@@ -25,13 +25,11 @@
 ## 📈 GitHub activity
 
 <div align="center">
-  <a href="https://github.com/ShashGreninja?tab=repositories">
-    <img height="175" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ShashGreninja&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1726&amp;title_color=55dfe7&amp;text_color=c6d5e6&amp;icon_color=8b9dff&amp;rank_icon=github" />
-  </a>
-  <a href="https://github.com/ShashGreninja?tab=repositories">
-    <img height="175" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShashGreninja&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1726&amp;title_color=55dfe7&amp;text_color=c6d5e6" />
-  </a>
-  <br/>
+  <a href="https://github.com/ShashGreninja?tab=repositories"><img width="425" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=ShashGreninja&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1726&amp;title_color=55dfe7&amp;text_color=c6d5e6&amp;icon_color=8b9dff&amp;rank_icon=github&amp;card_width=455" /></a>
+  <a href="https://github.com/ShashGreninja?tab=repositories"><img width="425" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ShashGreninja&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1726&amp;title_color=55dfe7&amp;text_color=c6d5e6&amp;card_width=385" /></a>
+</div>
+
+<div align="center">
   <a href="https://github.com/ShashGreninja">
     <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ShashGreninja&amp;bg_color=0d1726&amp;color=c6d5e6&amp;line=55dfe7&amp;point=8b9dff&amp;hide_border=true&amp;area=true&amp;area_color=186a83" />
   </a>
